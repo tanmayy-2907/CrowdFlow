@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #1a1a1a;
+  --color-brand-safe: #3b82f6;
+  --color-brand-warning: #eab308;
+  --color-brand-critical: #ef4444;
+}
+
+body {
+  background-color: var(--color-brand-bg);
+  color: white;
+  margin: 0;
+  font-family: 'Inter', 'Roboto', sans-serif;
+}
